@@ -1,0 +1,27 @@
+[
+  {
+    "id": "dup",
+    "q": "SAMLResponse=AAA&SAMLResponse=BBB",
+    "note": "plain duplicate"
+  },
+  {
+    "id": "enc-key",
+    "q": "SAMLResponse=AAA&SAML%52esponse=BBB",
+    "note": "duplicate with percent-encoded key byte"
+  },
+  {
+    "id": "case",
+    "q": "SAMLResponse=AAA&samlresponse=BBB",
+    "note": "case-variant key"
+  },
+  {
+    "id": "semicolon",
+    "q": "SAMLResponse=AAA;SAMLResponse=BBB",
+    "note": "semicolon separator"
+  },
+  {
+    "id": "plus-space",
+    "q": "SAMLResponse=AAA&SAMLResponse+=BBB",
+    "note": "trailing + (space) in key"
+  }
+]
